@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b2e55">
+<title>TalentLens 双向人岗匹配与人才评价分析系统</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<section class="login-view" id="loginView">
+    <div class="login-shell">
+        <section class="welcome-panel">
+            <div class="welcome-orb orb-one"></div>
+            <div class="welcome-orb orb-two"></div>
+            <div class="welcome-content">
+                <div class="welcome-brand">
+                    <span class="brand-mark">TL</span>
+                    <span class="brand-name">TALENTLENS</span>
+                    <span class="brand-line">PEOPLE & OPPORTUNITY INTELLIGENCE</span>
+                </div>
+                <p class="welcome-kicker">让人才与机会，双向看见</p>
+                <h1 class="welcome-title">欢迎来到</h1>
+                <h2 class="welcome-title title-highlight">TalentLens</h2>
+                <h3 class="welcome-subtitle">双向人岗匹配与人才评价分析系统</h3>
+                <p class="welcome-description">
+                    从人才能力、岗位需求到成长目标与工作偏好，
+                    以证据为基础，呈现双方的适配程度、关键差距与待核验信息。
+                </p>
+                <div class="welcome-features">
+                    <div class="welcome-feature">
+                        <span class="feature-number">80</span>
+                        <span class="feature-text">项双向评价指标</span>
+                    </div>
+                    <div class="welcome-feature">
+                        <span class="feature-number">42 + 38</span>
+                        <span class="feature-text">岗位方与求职者视角</span>
+                    </div>
+                    <div class="welcome-feature">
+                        <span class="feature-number">04</span>
+                        <span class="feature-text">类角色化分析报告</span>
+                    </div>
+                </div>
+                <div class="welcome-points">
+                    <span>双向匹配</span>
+                    <span>硬条件核验</span>
+                    <span>证据追踪</span>
+                    <span>批量排序</span>
+                    <span>报告导出</span>
+                </div>
+                <p class="welcome-note">本地运行 · 数据保存在当前设备 · 支持人工复核</p>
+            </div>
+            <div class="welcome-bottom">TALENTLENS <span>·</span> PEOPLE & OPPORTUNITY</div>
+        </section>
+
+        <section class="auth-panel">
+            <div class="auth-panel-top">
+                <span class="auth-chip">LOCAL WORKSPACE</span>
+                <span class="auth-lock">● 安全登录</span>
+            </div>
+            <div class="auth-heading">
+                <h2 id="authTitle">欢迎回来</h2>
+                <p id="authDesc">登录后继续使用 TalentLens 工作台</p>
+            </div>
+            <div class="auth-tabs">
+                <button class="auth-tab active" type="button" data-auth-tab="login">账号登录</button>
+                <button class="auth-tab" type="button" data-auth-tab="register">创建账号</button>
+            </div>
+
+            <form id="loginForm" class="auth-form">
+                <label for="loginName">账号</label>
+                <input id="loginName" name="username" autocomplete="username" placeholder="请输入账号" required>
+                <label for="loginPassword">密码</label>
+                <input id="loginPassword" name="password" type="password" autocomplete="current-password" placeholder="请输入密码" required>
+                <div class="captcha-line">
+                    <div class="captcha-input">
+                        <label for="loginCaptchaText">验证码</label>
+                        <input id="loginCaptchaText" name="captcha" maxlength="5" placeholder="输入验证码" required>
+                    </div>
+                    <img id="loginCaptcha" class="captcha-image" alt="点击刷新验证码" title="点击刷新验证码" role="button" tabindex="0">
+                </div>
+                <button class="auth-submit" type="submit">登录系统 <span>→</span></button>
+            </form>
+
+            <form id="registerForm" class="auth-form hidden">
+                <label for="registerName">设置账号</label>
+                <input id="registerName" name="username" autocomplete="username" placeholder="3～32位字母、数字或符号" required>
+                <label for="registerDisplay">显示名称 <span class="optional">选填</span></label>
+                <input id="registerDisplay" name="display_name" placeholder="例如：张同学">
+                <label for="registerPassword">设置密码</label>
+                <input id="registerPassword" name="password" type="password" autocomplete="new-password" placeholder="至少6位" required>
+                <label for="registerConfirm">确认密码</label>
+                <input id="registerConfirm" name="confirm_password" type="password" autocomplete="new-password" placeholder="再次输入密码" required>
+                <div class="captcha-line">
+                    <div class="captcha-input">
+                        <label for="registerCaptchaText">验证码</label>
+                        <input id="registerCaptchaText" name="captcha" maxlength="5" placeholder="输入验证码" required>
+                    </div>
+                    <img id="registerCaptcha" class="captcha-image" alt="点击刷新验证码" title="点击刷新验证码" role="button" tabindex="0">
+                </div>
+                <button class="auth-submit" type="submit">注册并进入 <span>→</span></button>
+            </form>
+            <div class="auth-footer">
+                <span>TalentLens 本地工作空间</span>
+                <span>数据不上传云端</span>
+            </div>
+        </section>
+    </div>
+</section>
+
+<div class="app-view hidden" id="appView">
+    <header class="app-header">
+        <div class="header-brand">
+            <span class="header-logo">TL</span>
+            <div class="header-title-wrap">
+                <div class="header-title">TalentLens</div>
+                <div class="header-subtitle">双向人岗匹配与人才评价分析系统</div>
+            </div>
+        </div>
+        <div class="header-center">
+            <span class="header-spark"></span>
+            <span>证据驱动 · 双向公平 · 可人工复核</span>
+        </div>
+        <div class="header-actions">
+            <span class="service-state"><i></i>本地服务正常</span>
+            <div class="user-summary">
+                <span class="user-avatar" id="userAvatar">U</span>
+                <span class="user-name" id="userName">用户</span>
+                <span class="user-role" id="userRole">普通用户</span>
+            </div>
+            <button class="header-button" id="logoutBtn" type="button">退出登录</button>
+        </div>
+    </header>
+
+    <div class="workspace-shell" id="workspaceShell">
+        <aside class="module-panel" id="modulePanel">
+            <div class="panel-label-row">
+                <span class="panel-label">功能模块</span>
+                <button class="collapse-button" type="button" data-collapse="module" title="收起模块栏">‹</button>
+            </div>
+            <div class="module-list" id="moduleList"></div>
+            <div class="panel-bottom">
+                <span class="panel-bottom-dot"></span>
+                <span class="panel-bottom-text">本地数据空间</span>
+            </div>
+        </aside>
+
+        <aside class="action-panel" id="actionPanel">
+            <div class="panel-label-row">
+                <span class="panel-label">操作项目</span>
+                <button class="collapse-button" type="button" data-collapse="action" title="收起操作栏">‹</button>
+            </div>
+            <div class="action-context" id="actionContext">工作总览</div>
+            <div class="action-list" id="actionList"></div>
+            <div class="action-tip" id="actionTip">选择左侧模块，再选择要执行的操作。</div>
+        </aside>
+
+        <main class="demo-area">
+            <div class="demo-toolbar">
+                <div class="demo-location">
+                    <span class="location-mark">TL</span>
+                    <span>工作台</span>
+                    <span class="location-divider">/</span>
+                    <strong id="moduleTitle">工作总览</strong>
+                    <span class="location-divider">/</span>
+                    <span id="actionTitle">系统概况</span>
+                </div>
+                <div class="demo-toolbar-actions">
+                    <span class="data-tag" id="dataTag">本地 JSON 存储</span>
+                    <button class="download-button" id="downloadBtn" type="button">
+                        <span>↓</span> 下载报告
+                    </button>
+                </div>
+            </div>
+
+            <div class="demo-columns">
+                <section class="demo-main" id="demoMain">
+                    <div class="loading-card">正在加载工作台…</div>
+                </section>
+                <aside class="demo-side" id="demoSide">
+                    <div class="side-empty">选择一个模块开始操作。</div>
+                </aside>
+            </div>
+            <footer class="app-footer">
+                <span>TalentLens · 双向人岗评价</span>
+                <span>系统结论仅供辅助参考，不替代人工判断。</span>
+            </footer>
+        </main>
+    </div>
+</div>
+
+<div class="modal-layer hidden" id="modalLayer">
+    <div class="modal-card">
+        <div class="modal-heading">
+            <div>
+                <span class="modal-kicker">TALENTLENS WORKSPACE</span>
+                <h2 id="modalTitle">编辑资料</h2>
+            </div>
+            <button class="modal-close" type="button" id="modalClose">×</button>
+        </div>
+        <form id="modalForm">
+            <div class="modal-fields" id="modalFields"></div>
+            <div class="modal-actions">
+                <button class="secondary-button" type="button" id="modalCancel">取消</button>
+                <button class="primary-button" type="submit" id="modalSubmit">保存</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<input type="file" id="importFile" accept=".json" hidden>
+<div class="toast" id="toast"></div>
+</body>
+</html>

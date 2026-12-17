@@ -1,0 +1,4922 @@
+[
+  {
+    "id": "yanshi-job-001",
+    "title": "Python开发工程师",
+    "category": "软件研发",
+    "summary": "模拟岗位样本：负责软件研发相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "上海",
+    "work_modes": [
+      "hybrid"
+    ],
+    "required_skills": [
+      {
+        "name": "Python",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "Java",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "C++",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "SQL",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "REST API",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 1,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 9000,
+      "max": 18000
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "参与业务系统设计与开发",
+      "完成接口联调和代码评审",
+      "维护自动化测试与部署流程"
+    ],
+    "values": [
+      "协作共赢",
+      "持续学习",
+      "结果导向"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3000,
+    "annual_leave_days": 8,
+    "commute_minutes": 55,
+    "travel_days_per_month": 2,
+    "seniority": "junior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-002",
+    "title": "Java后端开发工程师",
+    "category": "软件研发",
+    "summary": "模拟岗位样本：负责软件研发相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "杭州",
+    "work_modes": [
+      "onsite"
+    ],
+    "required_skills": [
+      {
+        "name": "Java",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "C++",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "SQL",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "Git",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "Docker",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 2,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 9500,
+      "max": 18500
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "参与业务系统设计与开发",
+      "完成接口联调和代码评审",
+      "维护自动化测试与部署流程"
+    ],
+    "values": [
+      "协作共赢",
+      "持续学习",
+      "结果导向"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3300,
+    "annual_leave_days": 9,
+    "commute_minutes": 55,
+    "travel_days_per_month": 3,
+    "seniority": "mid",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-003",
+    "title": "Web前端工程师",
+    "category": "软件研发",
+    "summary": "模拟岗位样本：负责软件研发相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "南京",
+    "work_modes": [
+      "remote"
+    ],
+    "required_skills": [
+      {
+        "name": "C++",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "SQL",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "Git",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "REST API",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "Linux",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 3,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 10000,
+      "max": 19000
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "参与业务系统设计与开发",
+      "完成接口联调和代码评审",
+      "维护自动化测试与部署流程"
+    ],
+    "values": [
+      "协作共赢",
+      "持续学习",
+      "结果导向"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3600,
+    "annual_leave_days": 10,
+    "commute_minutes": 55,
+    "travel_days_per_month": 4,
+    "seniority": "senior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-004",
+    "title": "软件测试工程师",
+    "category": "软件研发",
+    "summary": "模拟岗位样本：负责软件研发相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "深圳",
+    "work_modes": [
+      "hybrid"
+    ],
+    "required_skills": [
+      {
+        "name": "SQL",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "Git",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "REST API",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "Docker",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "自动化测试",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 1,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 10500,
+      "max": 19500
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "参与业务系统设计与开发",
+      "完成接口联调和代码评审",
+      "维护自动化测试与部署流程"
+    ],
+    "values": [
+      "协作共赢",
+      "持续学习",
+      "结果导向"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3900,
+    "annual_leave_days": 11,
+    "commute_minutes": 55,
+    "travel_days_per_month": 2,
+    "seniority": "mid",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-005",
+    "title": "DevOps工程师",
+    "category": "软件研发",
+    "summary": "模拟岗位样本：负责软件研发相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "广州",
+    "work_modes": [
+      "onsite"
+    ],
+    "required_skills": [
+      {
+        "name": "Git",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "REST API",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "Docker",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "Linux",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "JavaScript",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 2,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 11000,
+      "max": 20000
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "参与业务系统设计与开发",
+      "完成接口联调和代码评审",
+      "维护自动化测试与部署流程"
+    ],
+    "values": [
+      "协作共赢",
+      "持续学习",
+      "结果导向"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 4200,
+    "annual_leave_days": 12,
+    "commute_minutes": 55,
+    "travel_days_per_month": 3,
+    "seniority": "junior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-006",
+    "title": "数据分析师",
+    "category": "数据分析",
+    "summary": "模拟岗位样本：负责数据分析相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "杭州",
+    "work_modes": [
+      "onsite"
+    ],
+    "required_skills": [
+      {
+        "name": "Python",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "SQL",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "Excel",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "Power BI",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "统计分析",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 1,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 9900,
+      "max": 18900
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "整理业务数据并建立分析口径",
+      "构建数据看板和分析报告",
+      "跟踪指标变化并提出改进建议"
+    ],
+    "values": [
+      "数据驱动",
+      "用户价值",
+      "持续学习"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3000,
+    "annual_leave_days": 8,
+    "commute_minutes": 55,
+    "travel_days_per_month": 2,
+    "seniority": "junior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-007",
+    "title": "商业分析师",
+    "category": "数据分析",
+    "summary": "模拟岗位样本：负责数据分析相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "南京",
+    "work_modes": [
+      "remote"
+    ],
+    "required_skills": [
+      {
+        "name": "SQL",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "Excel",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "Power BI",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "Tableau",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "数据可视化",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 2,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 10400,
+      "max": 19400
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "整理业务数据并建立分析口径",
+      "构建数据看板和分析报告",
+      "跟踪指标变化并提出改进建议"
+    ],
+    "values": [
+      "数据驱动",
+      "用户价值",
+      "持续学习"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3300,
+    "annual_leave_days": 9,
+    "commute_minutes": 55,
+    "travel_days_per_month": 3,
+    "seniority": "mid",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-008",
+    "title": "数据工程师",
+    "category": "数据分析",
+    "summary": "模拟岗位样本：负责数据分析相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "深圳",
+    "work_modes": [
+      "hybrid"
+    ],
+    "required_skills": [
+      {
+        "name": "Excel",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "Power BI",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "Tableau",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "统计分析",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "数据建模",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 3,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 10900,
+      "max": 19900
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "整理业务数据并建立分析口径",
+      "构建数据看板和分析报告",
+      "跟踪指标变化并提出改进建议"
+    ],
+    "values": [
+      "数据驱动",
+      "用户价值",
+      "持续学习"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3600,
+    "annual_leave_days": 10,
+    "commute_minutes": 55,
+    "travel_days_per_month": 4,
+    "seniority": "senior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-009",
+    "title": "BI分析师",
+    "category": "数据分析",
+    "summary": "模拟岗位样本：负责数据分析相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "广州",
+    "work_modes": [
+      "onsite"
+    ],
+    "required_skills": [
+      {
+        "name": "Power BI",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "Tableau",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "统计分析",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "数据可视化",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "ETL",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 1,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 11400,
+      "max": 20400
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "整理业务数据并建立分析口径",
+      "构建数据看板和分析报告",
+      "跟踪指标变化并提出改进建议"
+    ],
+    "values": [
+      "数据驱动",
+      "用户价值",
+      "持续学习"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3900,
+    "annual_leave_days": 11,
+    "commute_minutes": 55,
+    "travel_days_per_month": 2,
+    "seniority": "mid",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-010",
+    "title": "数据产品分析师",
+    "category": "数据分析",
+    "summary": "模拟岗位样本：负责数据分析相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "成都",
+    "work_modes": [
+      "remote"
+    ],
+    "required_skills": [
+      {
+        "name": "Tableau",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "统计分析",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "数据可视化",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "数据建模",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "A/B测试",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 2,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 11900,
+      "max": 20900
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "整理业务数据并建立分析口径",
+      "构建数据看板和分析报告",
+      "跟踪指标变化并提出改进建议"
+    ],
+    "values": [
+      "数据驱动",
+      "用户价值",
+      "持续学习"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 4200,
+    "annual_leave_days": 12,
+    "commute_minutes": 55,
+    "travel_days_per_month": 3,
+    "seniority": "junior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-011",
+    "title": "产品经理",
+    "category": "产品运营",
+    "summary": "模拟岗位样本：负责产品运营相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "南京",
+    "work_modes": [
+      "remote"
+    ],
+    "required_skills": [
+      {
+        "name": "需求分析",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "产品规划",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "PRD编写",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "用户研究",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "数据分析",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 1,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 10800,
+      "max": 19800
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "收集用户反馈并梳理产品需求",
+      "推进产品迭代和跨团队协作",
+      "跟踪产品指标并复盘运营效果"
+    ],
+    "values": [
+      "用户价值",
+      "协作共赢",
+      "主动负责"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3000,
+    "annual_leave_days": 8,
+    "commute_minutes": 55,
+    "travel_days_per_month": 2,
+    "seniority": "junior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-012",
+    "title": "产品助理",
+    "category": "产品运营",
+    "summary": "模拟岗位样本：负责产品运营相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "深圳",
+    "work_modes": [
+      "hybrid"
+    ],
+    "required_skills": [
+      {
+        "name": "产品规划",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "PRD编写",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "用户研究",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "原型设计",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "A/B测试",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 2,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 11300,
+      "max": 20300
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "收集用户反馈并梳理产品需求",
+      "推进产品迭代和跨团队协作",
+      "跟踪产品指标并复盘运营效果"
+    ],
+    "values": [
+      "用户价值",
+      "协作共赢",
+      "主动负责"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3300,
+    "annual_leave_days": 9,
+    "commute_minutes": 55,
+    "travel_days_per_month": 3,
+    "seniority": "mid",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-013",
+    "title": "用户运营专员",
+    "category": "产品运营",
+    "summary": "模拟岗位样本：负责产品运营相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "广州",
+    "work_modes": [
+      "onsite"
+    ],
+    "required_skills": [
+      {
+        "name": "PRD编写",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "用户研究",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "原型设计",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "数据分析",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "项目管理",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 3,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 11800,
+      "max": 20800
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "收集用户反馈并梳理产品需求",
+      "推进产品迭代和跨团队协作",
+      "跟踪产品指标并复盘运营效果"
+    ],
+    "values": [
+      "用户价值",
+      "协作共赢",
+      "主动负责"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3600,
+    "annual_leave_days": 10,
+    "commute_minutes": 55,
+    "travel_days_per_month": 4,
+    "seniority": "senior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-014",
+    "title": "增长运营专员",
+    "category": "产品运营",
+    "summary": "模拟岗位样本：负责产品运营相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "成都",
+    "work_modes": [
+      "remote"
+    ],
+    "required_skills": [
+      {
+        "name": "用户研究",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "原型设计",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "数据分析",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "A/B测试",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "用户增长",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 1,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 12300,
+      "max": 21300
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "收集用户反馈并梳理产品需求",
+      "推进产品迭代和跨团队协作",
+      "跟踪产品指标并复盘运营效果"
+    ],
+    "values": [
+      "用户价值",
+      "协作共赢",
+      "主动负责"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3900,
+    "annual_leave_days": 11,
+    "commute_minutes": 55,
+    "travel_days_per_month": 2,
+    "seniority": "mid",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-015",
+    "title": "项目运营专员",
+    "category": "产品运营",
+    "summary": "模拟岗位样本：负责产品运营相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "北京",
+    "work_modes": [
+      "hybrid"
+    ],
+    "required_skills": [
+      {
+        "name": "原型设计",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "数据分析",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "A/B测试",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "项目管理",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "竞品分析",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 2,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 12800,
+      "max": 21800
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "收集用户反馈并梳理产品需求",
+      "推进产品迭代和跨团队协作",
+      "跟踪产品指标并复盘运营效果"
+    ],
+    "values": [
+      "用户价值",
+      "协作共赢",
+      "主动负责"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 4200,
+    "annual_leave_days": 12,
+    "commute_minutes": 55,
+    "travel_days_per_month": 3,
+    "seniority": "junior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-016",
+    "title": "客户成功经理",
+    "category": "销售与客户成功",
+    "summary": "模拟岗位样本：负责销售与客户成功相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "深圳",
+    "work_modes": [
+      "hybrid"
+    ],
+    "required_skills": [
+      {
+        "name": "客户沟通",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "需求挖掘",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "商务谈判",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "CRM管理",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "方案演示",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 1,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 11700,
+      "max": 20700
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "理解客户需求并制定服务方案",
+      "维护客户关系并跟进合作进度",
+      "整理销售过程数据和客户反馈"
+    ],
+    "values": [
+      "用户价值",
+      "结果导向",
+      "主动负责"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3000,
+    "annual_leave_days": 8,
+    "commute_minutes": 55,
+    "travel_days_per_month": 2,
+    "seniority": "junior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-017",
+    "title": "商务拓展专员",
+    "category": "销售与客户成功",
+    "summary": "模拟岗位样本：负责销售与客户成功相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "广州",
+    "work_modes": [
+      "onsite"
+    ],
+    "required_skills": [
+      {
+        "name": "需求挖掘",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "商务谈判",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "CRM管理",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "销售预测",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "客户维护",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 2,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 12200,
+      "max": 21200
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "理解客户需求并制定服务方案",
+      "维护客户关系并跟进合作进度",
+      "整理销售过程数据和客户反馈"
+    ],
+    "values": [
+      "用户价值",
+      "结果导向",
+      "主动负责"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3300,
+    "annual_leave_days": 9,
+    "commute_minutes": 55,
+    "travel_days_per_month": 3,
+    "seniority": "mid",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-018",
+    "title": "销售运营专员",
+    "category": "销售与客户成功",
+    "summary": "模拟岗位样本：负责销售与客户成功相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "成都",
+    "work_modes": [
+      "remote"
+    ],
+    "required_skills": [
+      {
+        "name": "商务谈判",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "CRM管理",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "销售预测",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "方案演示",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "线索管理",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 3,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 12700,
+      "max": 21700
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "理解客户需求并制定服务方案",
+      "维护客户关系并跟进合作进度",
+      "整理销售过程数据和客户反馈"
+    ],
+    "values": [
+      "用户价值",
+      "结果导向",
+      "主动负责"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3600,
+    "annual_leave_days": 10,
+    "commute_minutes": 55,
+    "travel_days_per_month": 4,
+    "seniority": "senior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-019",
+    "title": "大客户销售",
+    "category": "销售与客户成功",
+    "summary": "模拟岗位样本：负责销售与客户成功相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "北京",
+    "work_modes": [
+      "hybrid"
+    ],
+    "required_skills": [
+      {
+        "name": "CRM管理",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "销售预测",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "方案演示",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "客户维护",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "合同管理",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 1,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 13200,
+      "max": 22200
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "理解客户需求并制定服务方案",
+      "维护客户关系并跟进合作进度",
+      "整理销售过程数据和客户反馈"
+    ],
+    "values": [
+      "用户价值",
+      "结果导向",
+      "主动负责"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3900,
+    "annual_leave_days": 11,
+    "commute_minutes": 55,
+    "travel_days_per_month": 2,
+    "seniority": "mid",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-020",
+    "title": "售前顾问",
+    "category": "销售与客户成功",
+    "summary": "模拟岗位样本：负责销售与客户成功相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "苏州",
+    "work_modes": [
+      "onsite"
+    ],
+    "required_skills": [
+      {
+        "name": "销售预测",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "方案演示",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "客户维护",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "线索管理",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "问题处理",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 2,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 13700,
+      "max": 22700
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "理解客户需求并制定服务方案",
+      "维护客户关系并跟进合作进度",
+      "整理销售过程数据和客户反馈"
+    ],
+    "values": [
+      "用户价值",
+      "结果导向",
+      "主动负责"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 4200,
+    "annual_leave_days": 12,
+    "commute_minutes": 55,
+    "travel_days_per_month": 3,
+    "seniority": "junior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-021",
+    "title": "UI设计师",
+    "category": "设计体验",
+    "summary": "模拟岗位样本：负责设计体验相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "广州",
+    "work_modes": [
+      "onsite"
+    ],
+    "required_skills": [
+      {
+        "name": "Figma",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "UI设计",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "UX研究",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "交互原型",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "用户访谈",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 1,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 12600,
+      "max": 21600
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "开展用户研究并梳理体验问题",
+      "制作交互原型和视觉设计稿",
+      "推动设计规范落地并参与验收"
+    ],
+    "values": [
+      "用户价值",
+      "持续学习",
+      "协作共赢"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3000,
+    "annual_leave_days": 8,
+    "commute_minutes": 55,
+    "travel_days_per_month": 2,
+    "seniority": "junior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-022",
+    "title": "UX设计师",
+    "category": "设计体验",
+    "summary": "模拟岗位样本：负责设计体验相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "成都",
+    "work_modes": [
+      "remote"
+    ],
+    "required_skills": [
+      {
+        "name": "UI设计",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "UX研究",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "交互原型",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "视觉规范",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "可用性测试",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 2,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 13100,
+      "max": 22100
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "开展用户研究并梳理体验问题",
+      "制作交互原型和视觉设计稿",
+      "推动设计规范落地并参与验收"
+    ],
+    "values": [
+      "用户价值",
+      "持续学习",
+      "协作共赢"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3300,
+    "annual_leave_days": 9,
+    "commute_minutes": 55,
+    "travel_days_per_month": 3,
+    "seniority": "mid",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-023",
+    "title": "交互设计师",
+    "category": "设计体验",
+    "summary": "模拟岗位样本：负责设计体验相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "北京",
+    "work_modes": [
+      "hybrid"
+    ],
+    "required_skills": [
+      {
+        "name": "UX研究",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "交互原型",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "视觉规范",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "用户访谈",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "设计系统",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 3,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 13600,
+      "max": 22600
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "开展用户研究并梳理体验问题",
+      "制作交互原型和视觉设计稿",
+      "推动设计规范落地并参与验收"
+    ],
+    "values": [
+      "用户价值",
+      "持续学习",
+      "协作共赢"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3600,
+    "annual_leave_days": 10,
+    "commute_minutes": 55,
+    "travel_days_per_month": 4,
+    "seniority": "senior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-024",
+    "title": "视觉设计师",
+    "category": "设计体验",
+    "summary": "模拟岗位样本：负责设计体验相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "苏州",
+    "work_modes": [
+      "onsite"
+    ],
+    "required_skills": [
+      {
+        "name": "交互原型",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "视觉规范",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "用户访谈",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "可用性测试",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "信息架构",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 1,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 14100,
+      "max": 23100
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "开展用户研究并梳理体验问题",
+      "制作交互原型和视觉设计稿",
+      "推动设计规范落地并参与验收"
+    ],
+    "values": [
+      "用户价值",
+      "持续学习",
+      "协作共赢"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3900,
+    "annual_leave_days": 11,
+    "commute_minutes": 55,
+    "travel_days_per_month": 2,
+    "seniority": "mid",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-025",
+    "title": "产品体验设计师",
+    "category": "设计体验",
+    "summary": "模拟岗位样本：负责设计体验相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "上海",
+    "work_modes": [
+      "remote"
+    ],
+    "required_skills": [
+      {
+        "name": "视觉规范",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "用户访谈",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "可用性测试",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "设计系统",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "动效设计",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 2,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 14600,
+      "max": 23600
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "开展用户研究并梳理体验问题",
+      "制作交互原型和视觉设计稿",
+      "推动设计规范落地并参与验收"
+    ],
+    "values": [
+      "用户价值",
+      "持续学习",
+      "协作共赢"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 4200,
+    "annual_leave_days": 12,
+    "commute_minutes": 55,
+    "travel_days_per_month": 3,
+    "seniority": "junior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-026",
+    "title": "财务分析专员",
+    "category": "财务分析",
+    "summary": "模拟岗位样本：负责财务分析相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "成都",
+    "work_modes": [
+      "remote"
+    ],
+    "required_skills": [
+      {
+        "name": "财务分析",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "Excel",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "预算管理",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "成本核算",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "财务建模",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 1,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 13500,
+      "max": 22500
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "整理财务数据并完成经营分析",
+      "跟踪预算执行和成本变化",
+      "编制分析报告并核对关键数据"
+    ],
+    "values": [
+      "数据驱动",
+      "结果导向",
+      "主动负责"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3000,
+    "annual_leave_days": 8,
+    "commute_minutes": 55,
+    "travel_days_per_month": 2,
+    "seniority": "junior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-027",
+    "title": "预算管理专员",
+    "category": "财务分析",
+    "summary": "模拟岗位样本：负责财务分析相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "北京",
+    "work_modes": [
+      "hybrid"
+    ],
+    "required_skills": [
+      {
+        "name": "Excel",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "预算管理",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "成本核算",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "会计基础",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "风险分析",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 2,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 14000,
+      "max": 23000
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "整理财务数据并完成经营分析",
+      "跟踪预算执行和成本变化",
+      "编制分析报告并核对关键数据"
+    ],
+    "values": [
+      "数据驱动",
+      "结果导向",
+      "主动负责"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3300,
+    "annual_leave_days": 9,
+    "commute_minutes": 55,
+    "travel_days_per_month": 3,
+    "seniority": "mid",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-028",
+    "title": "成本分析师",
+    "category": "财务分析",
+    "summary": "模拟岗位样本：负责财务分析相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "苏州",
+    "work_modes": [
+      "onsite"
+    ],
+    "required_skills": [
+      {
+        "name": "预算管理",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "成本核算",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "会计基础",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "财务建模",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "报表编制",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 3,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 14500,
+      "max": 23500
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "整理财务数据并完成经营分析",
+      "跟踪预算执行和成本变化",
+      "编制分析报告并核对关键数据"
+    ],
+    "values": [
+      "数据驱动",
+      "结果导向",
+      "主动负责"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3600,
+    "annual_leave_days": 10,
+    "commute_minutes": 55,
+    "travel_days_per_month": 4,
+    "seniority": "senior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-029",
+    "title": "经营分析专员",
+    "category": "财务分析",
+    "summary": "模拟岗位样本：负责财务分析相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "上海",
+    "work_modes": [
+      "remote"
+    ],
+    "required_skills": [
+      {
+        "name": "成本核算",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "会计基础",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "财务建模",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "风险分析",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "Power BI",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 1,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 15000,
+      "max": 24000
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "整理财务数据并完成经营分析",
+      "跟踪预算执行和成本变化",
+      "编制分析报告并核对关键数据"
+    ],
+    "values": [
+      "数据驱动",
+      "结果导向",
+      "主动负责"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3900,
+    "annual_leave_days": 11,
+    "commute_minutes": 55,
+    "travel_days_per_month": 2,
+    "seniority": "mid",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-030",
+    "title": "财务数据专员",
+    "category": "财务分析",
+    "summary": "模拟岗位样本：负责财务分析相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "杭州",
+    "work_modes": [
+      "hybrid"
+    ],
+    "required_skills": [
+      {
+        "name": "会计基础",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "财务建模",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "风险分析",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "报表编制",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "数据核对",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 2,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 15500,
+      "max": 24500
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "整理财务数据并完成经营分析",
+      "跟踪预算执行和成本变化",
+      "编制分析报告并核对关键数据"
+    ],
+    "values": [
+      "数据驱动",
+      "结果导向",
+      "主动负责"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 4200,
+    "annual_leave_days": 12,
+    "commute_minutes": 55,
+    "travel_days_per_month": 3,
+    "seniority": "junior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-031",
+    "title": "招聘专员",
+    "category": "人力资源",
+    "summary": "模拟岗位样本：负责人力资源相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "北京",
+    "work_modes": [
+      "hybrid"
+    ],
+    "required_skills": [
+      {
+        "name": "人才招聘",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "面试评估",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "员工沟通",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "培训设计",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "劳动法规基础",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 1,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 14400,
+      "max": 23400
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "开展岗位需求沟通和招聘流程管理",
+      "维护员工服务记录和人才资料",
+      "跟踪招聘或培训数据并持续优化流程"
+    ],
+    "values": [
+      "协作共赢",
+      "主动负责",
+      "持续学习"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3000,
+    "annual_leave_days": 8,
+    "commute_minutes": 55,
+    "travel_days_per_month": 2,
+    "seniority": "junior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-032",
+    "title": "人力资源专员",
+    "category": "人力资源",
+    "summary": "模拟岗位样本：负责人力资源相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "苏州",
+    "work_modes": [
+      "onsite"
+    ],
+    "required_skills": [
+      {
+        "name": "面试评估",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "员工沟通",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "培训设计",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "绩效管理",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "HR数据分析",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 2,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 14900,
+      "max": 23900
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "开展岗位需求沟通和招聘流程管理",
+      "维护员工服务记录和人才资料",
+      "跟踪招聘或培训数据并持续优化流程"
+    ],
+    "values": [
+      "协作共赢",
+      "主动负责",
+      "持续学习"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3300,
+    "annual_leave_days": 9,
+    "commute_minutes": 55,
+    "travel_days_per_month": 3,
+    "seniority": "mid",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-033",
+    "title": "培训发展专员",
+    "category": "人力资源",
+    "summary": "模拟岗位样本：负责人力资源相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "上海",
+    "work_modes": [
+      "remote"
+    ],
+    "required_skills": [
+      {
+        "name": "员工沟通",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "培训设计",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "绩效管理",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "劳动法规基础",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "人才盘点",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 3,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 15400,
+      "max": 24400
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "开展岗位需求沟通和招聘流程管理",
+      "维护员工服务记录和人才资料",
+      "跟踪招聘或培训数据并持续优化流程"
+    ],
+    "values": [
+      "协作共赢",
+      "主动负责",
+      "持续学习"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3600,
+    "annual_leave_days": 10,
+    "commute_minutes": 55,
+    "travel_days_per_month": 4,
+    "seniority": "senior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-034",
+    "title": "员工关系专员",
+    "category": "人力资源",
+    "summary": "模拟岗位样本：负责人力资源相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "杭州",
+    "work_modes": [
+      "hybrid"
+    ],
+    "required_skills": [
+      {
+        "name": "培训设计",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "绩效管理",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "劳动法规基础",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "HR数据分析",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "岗位分析",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 1,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 15900,
+      "max": 24900
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "开展岗位需求沟通和招聘流程管理",
+      "维护员工服务记录和人才资料",
+      "跟踪招聘或培训数据并持续优化流程"
+    ],
+    "values": [
+      "协作共赢",
+      "主动负责",
+      "持续学习"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3900,
+    "annual_leave_days": 11,
+    "commute_minutes": 55,
+    "travel_days_per_month": 2,
+    "seniority": "mid",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-035",
+    "title": "人力数据分析师",
+    "category": "人力资源",
+    "summary": "模拟岗位样本：负责人力资源相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "南京",
+    "work_modes": [
+      "onsite"
+    ],
+    "required_skills": [
+      {
+        "name": "绩效管理",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "劳动法规基础",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "HR数据分析",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "人才盘点",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "组织协作",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 2,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 16400,
+      "max": 25400
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "开展岗位需求沟通和招聘流程管理",
+      "维护员工服务记录和人才资料",
+      "跟踪招聘或培训数据并持续优化流程"
+    ],
+    "values": [
+      "协作共赢",
+      "主动负责",
+      "持续学习"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 4200,
+    "annual_leave_days": 12,
+    "commute_minutes": 55,
+    "travel_days_per_month": 3,
+    "seniority": "junior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-036",
+    "title": "项目经理助理",
+    "category": "项目管理",
+    "summary": "模拟岗位样本：负责项目管理相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "苏州",
+    "work_modes": [
+      "onsite"
+    ],
+    "required_skills": [
+      {
+        "name": "项目计划",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "进度管理",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "风险管理",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "跨团队沟通",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "质量管理",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 1,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 15300,
+      "max": 24300
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "制定项目计划并跟踪关键节点",
+      "协调团队资源处理项目风险",
+      "整理项目交付材料并组织复盘"
+    ],
+    "values": [
+      "主动负责",
+      "协作共赢",
+      "结果导向"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3000,
+    "annual_leave_days": 8,
+    "commute_minutes": 55,
+    "travel_days_per_month": 2,
+    "seniority": "junior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-037",
+    "title": "项目管理专员",
+    "category": "项目管理",
+    "summary": "模拟岗位样本：负责项目管理相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "上海",
+    "work_modes": [
+      "remote"
+    ],
+    "required_skills": [
+      {
+        "name": "进度管理",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "风险管理",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "跨团队沟通",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "需求管理",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "文档管理",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 2,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 15800,
+      "max": 24800
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "制定项目计划并跟踪关键节点",
+      "协调团队资源处理项目风险",
+      "整理项目交付材料并组织复盘"
+    ],
+    "values": [
+      "主动负责",
+      "协作共赢",
+      "结果导向"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3300,
+    "annual_leave_days": 9,
+    "commute_minutes": 55,
+    "travel_days_per_month": 3,
+    "seniority": "mid",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-038",
+    "title": "交付项目经理",
+    "category": "项目管理",
+    "summary": "模拟岗位样本：负责项目管理相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "杭州",
+    "work_modes": [
+      "hybrid"
+    ],
+    "required_skills": [
+      {
+        "name": "风险管理",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "跨团队沟通",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "需求管理",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "质量管理",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "敏捷实践",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 3,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 16300,
+      "max": 25300
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "制定项目计划并跟踪关键节点",
+      "协调团队资源处理项目风险",
+      "整理项目交付材料并组织复盘"
+    ],
+    "values": [
+      "主动负责",
+      "协作共赢",
+      "结果导向"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3600,
+    "annual_leave_days": 10,
+    "commute_minutes": 55,
+    "travel_days_per_month": 4,
+    "seniority": "senior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-039",
+    "title": "实施顾问",
+    "category": "项目管理",
+    "summary": "模拟岗位样本：负责项目管理相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "南京",
+    "work_modes": [
+      "onsite"
+    ],
+    "required_skills": [
+      {
+        "name": "跨团队沟通",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "需求管理",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "质量管理",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "文档管理",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "资源协调",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 1,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 16800,
+      "max": 25800
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "制定项目计划并跟踪关键节点",
+      "协调团队资源处理项目风险",
+      "整理项目交付材料并组织复盘"
+    ],
+    "values": [
+      "主动负责",
+      "协作共赢",
+      "结果导向"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 3900,
+    "annual_leave_days": 11,
+    "commute_minutes": 55,
+    "travel_days_per_month": 2,
+    "seniority": "mid",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  },
+  {
+    "id": "yanshi-job-040",
+    "title": "项目协调专员",
+    "category": "项目管理",
+    "summary": "模拟岗位样本：负责项目管理相关工作，参与团队协作、过程管理与阶段成果交付。",
+    "location": "深圳",
+    "work_modes": [
+      "remote"
+    ],
+    "required_skills": [
+      {
+        "name": "需求管理",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "质量管理",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 1.0
+      },
+      {
+        "name": "文档管理",
+        "level": 2,
+        "years": 1,
+        "hard": false,
+        "weight": 0.8
+      },
+      {
+        "name": "敏捷实践",
+        "level": 3,
+        "years": 2,
+        "hard": false,
+        "weight": 0.8
+      }
+    ],
+    "preferred_skills": [
+      {
+        "name": "项目复盘",
+        "level": 2,
+        "years": 1
+      }
+    ],
+    "min_experience_years": 2,
+    "experience_hard": false,
+    "education": {
+      "min_level": "bachelor",
+      "hard": false
+    },
+    "salary_range": {
+      "min": 17300,
+      "max": 26300
+    },
+    "employment_type": "full-time",
+    "availability_required": "2027-03-01",
+    "responsibilities": [
+      "制定项目计划并跟踪关键节点",
+      "协调团队资源处理项目风险",
+      "整理项目交付材料并组织复盘"
+    ],
+    "values": [
+      "主动负责",
+      "协作共赢",
+      "结果导向"
+    ],
+    "growth_offerings": [
+      "专业能力提升",
+      "跨团队项目实践",
+      "阶段性复盘"
+    ],
+    "learning_budget": 4200,
+    "annual_leave_days": 12,
+    "commute_minutes": 55,
+    "travel_days_per_month": 3,
+    "seniority": "junior",
+    "collaboration_requirements": [
+      "能够与产品、研发或业务团队保持有效协作"
+    ],
+    "ownership_expectations": [
+      "能够对负责事项持续跟进并推动交付"
+    ],
+    "problem_solving_expectations": [
+      "能够定位问题并提出可执行的解决方案"
+    ],
+    "communication_expectations": [
+      "能够清晰表达进展、风险和结论"
+    ],
+    "stakeholder_expectations": [
+      "能够与相关协作方同步目标和进度"
+    ],
+    "delivery_expectations": [
+      "能够按计划完成阶段任务并沉淀交付材料"
+    ],
+    "innovation_expectations": [
+      "能够结合实际情况提出改进思路"
+    ],
+    "risk_management_expectations": [
+      "能够识别常见风险并及时反馈"
+    ],
+    "learning_agility_expectations": [
+      "能够主动学习新工具和业务知识"
+    ],
+    "adaptability_expectations": [
+      "能够适应需求变化并及时调整计划"
+    ],
+    "decision_quality_expectations": [
+      "能够基于事实和数据进行判断"
+    ],
+    "analytical_expectations": [
+      "能够拆解问题并整理关键数据"
+    ],
+    "customer_orientation_expectations": [
+      "能够关注用户或业务方的实际需求"
+    ],
+    "compliance_expectations": [
+      "能够遵守流程规范并保护业务资料"
+    ],
+    "data_source": "synthetic_demo",
+    "data_label": "模拟演示数据"
+  }
+]
